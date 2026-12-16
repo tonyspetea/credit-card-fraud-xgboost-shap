@@ -2,8 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue) ![XGBoost](https://img.shields.io/badge/XGBoost-2.0-orange) ![Streamlit](https://img.shields.io/badge/Streamlit-1.x-red) ![ROC--AUC](https://img.shields.io/badge/ROC--AUC-0.9785-green) ![PR--AUC](https://img.shields.io/badge/PR--AUC-0.7974-brightgreen)
 
-A machine learning system that detects fraudulent credit card transactions in real time, built by a fraud analyst with 2+ years investigating financial crime at DTB Bank Kenya.
-
+A machine learning system that detects fraudulent credit card transactions with interactive scoring app, 
 ---
 
 ## What it does
@@ -35,22 +34,11 @@ A machine learning system that detects fraudulent credit card transactions in re
 
 ---
 
-## Why this project is different
-
-Most fraud detection projects are built from textbooks. This one was built by someone who has:
-- Investigated real fraud and money laundering cases at a major Kenyan bank
-- Used NetGuardian fraud prevention systems in production
-- Built and enforced real fraud prevention policies and risk frameworks
-
-The model reflects patterns that actually matter to fraud teams, not just academic benchmarks.
-
----
-
 ## Tech stack
 
 - **Model:** XGBoost classifier with SMOTE for class imbalance
 - **Explainability:** SHAP TreeExplainer for per-transaction explanations
-- **App:** Streamlit with real-time prediction
+- **App:** Streamlit with interactive scoring app
 - **Data:** Kaggle Credit Card Fraud dataset (284,807 transactions, 492 fraud cases)
 
 ---
