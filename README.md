@@ -58,7 +58,7 @@ streamlit run app.py
 
 ## Author
 
-**Antony Mutwiri** — Data Scientist & Fraud Analyst  
+**Antony Mutwiri** — Open to freelance projects in fraud detection.  
 [GitHub](https://github.com/tonyspetea) • Nairobi, Kenya  
 
 > Open to remote data science roles and freelance projects in fraud detection, financial analytics, and machine learning.
