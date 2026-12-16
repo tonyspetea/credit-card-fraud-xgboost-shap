@@ -1,4 +1,4 @@
-# Real-Time Fraud Detection System
+# Credit Card Fraud Detection with XGBoost, SHAP and Streamlit
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue) ![XGBoost](https://img.shields.io/badge/XGBoost-2.0-orange) ![Streamlit](https://img.shields.io/badge/Streamlit-1.x-red) ![ROC--AUC](https://img.shields.io/badge/ROC--AUC-0.9785-green) ![PR--AUC](https://img.shields.io/badge/PR--AUC-0.7974-brightgreen)
 
